@@ -31,7 +31,7 @@ Email: Welcome to our system!
 ![Sequence Diagram](docs/diagrams/lab15_sequence.png)
 
 ## Lab Manual
-The manual for Labs 11 to 16 is in [docs/Labs_11_to_16_Lab_Manual.docx](docs/Labs_11_to_16_Lab_Manual.docx).
+The manual for Labs 1 to 16 is in [docs/Labs_1_to_16_Lab_Manual.docx](docs/Labs_1_to_16_Lab_Manual.docx).
 
 | Lab | Repository |
 |---|---|
